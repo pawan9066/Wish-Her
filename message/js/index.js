@@ -1,6 +1,6 @@
 this.$dom = {};
 this.$dom.animatedText = document.createElement('div');
-this.text = "MERIII JANNNUUU";  // MESSAGE AREA , THIS CAN BE CHANGED FROM YOUR MESSAGE :)
+this.text = "MERIII JANNNUUU, MERI SONALLL I LOVE YOU SO MUCH. I AM SO GRATEFUL TO HAVE YOU IN MY LIFE. AISE HI HAMARA PYAAR BADHTAA JAAYE SAALO SAAL";  // MESSAGE AREA , THIS CAN BE CHANGED FROM YOUR MESSAGE :)
 this.$dom.container = document.getElementById('container');
 this.$dom.container.appendChild(this.$dom.animatedText);
 animateText();

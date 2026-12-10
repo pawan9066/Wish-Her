@@ -6,7 +6,7 @@ var w = c.width = window.innerWidth,
 		hh = h / 2,
 
 		opts = {
-			strings: [ 'HAPPY', 'BIRTHDAY','SWEETY' ],
+			strings: [ 'HAPPY', '10 MONTH ANNIVERSARY','MY LOVE, MY SWEETUU!!' ],
 			charSize: 30,
 			charSpacing: 35,
 			lineHeight: 40,
